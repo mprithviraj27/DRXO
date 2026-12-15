@@ -5,6 +5,9 @@ authors:
   - family-names: "Prithvi Raj"
     given-names: "Mathala"
     affiliation: "Anil Neerukonda Institute of Technology & Sciences (ANITS), Visakhapatnam, India"
+  - family-names: "Venkatesh"
+    given-names: "Durga Janaki"
+    affiliation: "Aditya University, Surampalem, India"
 license: MIT
 version: "1.1.0"
 doi: "10.5281/zenodo.24165111"

@@ -1,6 +1,6 @@
 # DRXO — Dynamic Recrystallization Optimizer
 
-Code and raw results for the article *"Dynamic recrystallization as a design framework for differential evolution: age-based grain consumption and stored-energy migration"* (M. Prithvi Raj, D.J. Venkatesh). Earlier title of the same work: *"A dynamic-recrystallization model for adaptive differential evolution: thermal mobility, grain consumption and stored-energy migration"*.
+Code and raw results for the article *"Age-based replacement and a fitness-dependent driving force for differential evolution: held-out benchmarking and mechanical design applications"* (M. Prithvi Raj, D.J. Venkatesh). Earlier titles of the same work: *"Dynamic recrystallization as a design framework for differential evolution: age-based grain consumption and stored-energy migration"* and *"A dynamic-recrystallization model for adaptive differential evolution: thermal mobility, grain consumption and stored-energy migration"*.
 
 DRXO is a differential evolution algorithm derived from a coupled model of dynamic recrystallization: a thermal state set by the success rate controls the scale factor (Arrhenius mobility) and the nucleation parameters (Zener–Hollomon factor); accepted trials replace the oldest grains; a stored-energy driving force scales the attraction toward the growth front; strain triggers nucleation.
 
@@ -65,14 +65,16 @@ Please cite the article (details will be added on publication).
 
 MIT for the DRXO code; benchmark codes remain under the organisers' terms.
 
-## Revision analyses (release v1.1.0)
+## Revision analyses (releases v1.1.0 and v1.2.0)
 
-The folder `DRXO_revision/` contains the analyses added in the revised manuscript. Nothing in it changes the frozen algorithm; `drxo/drxo.py` and its SHA-256 are the same as in v1.0.0 and v1.0.1. The folder contains:
+The folder `DRXO_revision/` contains the analyses added in the revised manuscript. Nothing in it changes the frozen algorithm; `drxo/drxo.py` and its SHA-256 are the same as in v1.0.0, v1.0.1 and v1.1.0. The folder contains:
 
 - the paired re-analysis of all same-seed comparisons;
 - Holm corrections and bootstrap confidence intervals for the held-out tests;
 - traces of all 75 held-out runs on CEC 2014 F29;
 - replacement diagnostics (age-based versus cyclic);
-- the 2³ parameter factorial.
+- the 2³ parameter factorial;
+- the engineering design case studies (best designs and constraint values on five CEC 2020 mechanical problems; added in v1.2.0);
+- the scripts of all seven figures of the article (added or updated in v1.2.0).
 
 See `DRXO_revision/README.md` for details.

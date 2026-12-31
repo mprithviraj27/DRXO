@@ -1,6 +1,6 @@
 import json, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 8.5})
+plt.rcParams.update({"font.family": ["Times New Roman", "Liberation Serif", "DejaVu Serif"], "mathtext.fontset": "stix", "font.size": 8.5})
 D = 30; mx = 10000 * D; b = 2900
 runs = {"Failed run (seed 6)": json.load(open("runs/D30_s6.json")), "Successful run (seed 0)": json.load(open("runs/D30_s0.json"))}
 sty = {"Failed run (seed 6)": ("#c55a11", "-"), "Successful run (seed 0)": ("#1f4e79", "-")}
@@ -21,4 +21,4 @@ axs[1, 1].axhline(6, color="#444444", ls="--", lw=0.9); axs[1, 1].text(0.62, 6.3
 axs[1, 1].set_ylabel("Largest strain in the population")
 for a, t in zip(axs.flat, "abcd"):
     a.set_xlabel("Fraction of the budget"); a.grid(alpha=0.3, lw=0.5); a.set_title(f"({t})", loc="left", fontsize=9)
-fig.tight_layout(); fig.savefig("fig_f29.png", dpi=200)
+fig.tight_layout(); fig.savefig("Figure5_F29_traces.tif", dpi=600, pil_kwargs={"compression": "tiff_lzw"}); fig.savefig("Figure5_F29_traces.pdf")
